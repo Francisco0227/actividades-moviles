@@ -4,7 +4,7 @@ import { Image, StyleSheet, Text, View } from "react-native";
 export default function Details() {
   const params = useLocalSearchParams();
   return (
-    <View style={{ flex: 1, backgroundColor: params.color }}>
+    <View style={{ flex: 1, backgroundColor: params.color as string }}>
       <Text style={styles.name}>{params.name}</Text>
       <Text style={styles.tag}>{params.type}</Text>
       <View style={{ flexDirection: "row", justifyContent: "center" }}>
